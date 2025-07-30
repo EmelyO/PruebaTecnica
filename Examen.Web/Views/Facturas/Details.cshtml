@@ -1,0 +1,80 @@
+﻿@model Examen.Web.Models.insurance.Factura.GetFacturaDto
+@{
+    ViewData["Title"] = "Details";
+    var detalles = ViewBag.Detalles as List<Examen.Web.Models.insurance.FacturaDetalle.GetFacturaDetalleDto>;
+}
+
+<h1>Factura - Detalles</h1>
+
+<div>
+    <h4>Datos de la Factura</h4>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-2">Factura ID</dt>
+        <dd class="col-sm-10">@Model.FacturaId</dd>
+
+        <dt class="col-sm-2">Cliente ID</dt>
+        <dd class="col-sm-10">@Model.ClienteId</dd>
+
+        <dt class="col-sm-2">Fecha</dt>
+        <dd class="col-sm-10">@Model.Fecha.ToString("yyyy-MM-dd HH:mm")</dd>
+    </dl>
+</div>
+
+<hr />
+
+<h4>Detalles de la Factura</h4>
+
+@if (ViewBag.Detalles != null && ((List<Examen.Web.Models.insurance.FacturaDetalle.GetFacturaDetalleDto>)ViewBag.Detalles).Any())
+{
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Detalle ID</th>
+                <th>Producto ID</th>
+                <th>Cantidad</th>
+                <th>Precio Unitario</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in (List<Examen.Web.Models.insurance.FacturaDetalle.GetFacturaDetalleDto>)ViewBag.Detalles)
+            {
+                <tr>
+                    <td>@item.DetalleFacturaId</td>
+                    <td>@item.ProductoId</td>
+                    <td>@item.Cantidad</td>
+                    <td>@item.PrecioUnitario.ToString("C")</td>
+                    <td>
+                        <a asp-controller="FacturasDetalle"
+                           asp-action="Delete"
+                           asp-route-id="@item.DetalleFacturaId"
+                           asp-route-facturaId="@Model.FacturaId"
+                           class="btn btn-danger btn-sm">
+                            Eliminar
+                        </a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+else
+{
+    <p>No hay detalles asociados a esta factura.</p>
+}
+
+<a asp-controller="FacturasDetalle"
+   asp-action="AddDetalle"
+   asp-route-facturaId="@Model.FacturaId"
+   class="btn btn-success">
+    Agregar Detalle
+</a>
+<hr />
+
+
+
+<div>
+    @Html.ActionLink("Editar", "Edit", new { id = Model.FacturaId }, new { @class = "btn btn-primary" }) |
+    @Html.ActionLink("Volver a la lista", "Index", null, new { @class = "btn btn-secondary" })
+</div>

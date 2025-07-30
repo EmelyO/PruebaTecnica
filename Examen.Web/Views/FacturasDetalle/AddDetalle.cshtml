@@ -1,0 +1,25 @@
+﻿@model Examen.Web.Models.insurance.FacturaDetalle.AddFacturaDetalleDto
+
+<h2>Agregar Detalle</h2>
+<form asp-action="AddDetalle">
+    <input type="hidden" asp-for="FacturaId" />
+
+    <div class="form-group">
+        <label asp-for="ProductoId"></label>
+        <input asp-for="ProductoId" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Cantidad"></label>
+        <input asp-for="Cantidad" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label asp-for="PrecioUnitario"></label>
+        <input asp-for="PrecioUnitario" class="form-control" />
+    </div>
+
+    <button type="submit" class="btn btn-success">Guardar</button>
+
+    @Html.ActionLink("Volver a la lista", "Index", null, new { @class = "btn btn-secondary" })
+</form>

@@ -1,0 +1,160 @@
+[
+  {
+    "ContainingType": "Examen.Api.Controllers.FacturasController",
+    "Method": "Delete",
+    "RelativePath": "api/Facturas/DeleteFacturas{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Examen.Api.Controllers.FacturasController",
+    "Method": "Get",
+    "RelativePath": "api/Facturas/GetByID{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Examen.Api.Controllers.FacturasController",
+    "Method": "Get",
+    "RelativePath": "api/Facturas/GetFacturas",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Examen.Api.Controllers.FacturasController",
+    "Method": "Put",
+    "RelativePath": "api/Facturas/ModifyFacturas{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "updateFacturaDto",
+        "Type": "Examen.Application.Dtos.UpdateFacturaDto",
+        "IsRequired": true
+      },
+      {
+        "Name": "id",
+        "Type": "",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Examen.Api.Controllers.FacturasController",
+    "Method": "Post",
+    "RelativePath": "api/Facturas/SaveFacturasDetalle",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "addFacturaDto",
+        "Type": "Examen.Application.Dtos.AddFacturaDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Examen.Api.Controllers.FacturasDetalleController",
+    "Method": "Delete",
+    "RelativePath": "api/FacturasDetalle/DeleteFacturaDetalle{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Examen.Api.Controllers.FacturasDetalleController",
+    "Method": "Get",
+    "RelativePath": "api/FacturasDetalle/GetByID{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Examen.Api.Controllers.FacturasDetalleController",
+    "Method": "Get",
+    "RelativePath": "api/FacturasDetalle/GetFacturasDetalle",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Examen.Api.Controllers.FacturasDetalleController",
+    "Method": "Put",
+    "RelativePath": "api/FacturasDetalle/ModifyFacturasDetalle{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "updateFacturaDetalleDto",
+        "Type": "Examen.Application.Dtos.UpdateFacturaDetalleDto",
+        "IsRequired": true
+      },
+      {
+        "Name": "id",
+        "Type": "",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Examen.Api.Controllers.FacturasDetalleController",
+    "Method": "Post",
+    "RelativePath": "api/FacturasDetalle/SaveFacturasDetalle",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "addFacturaDetalleDto",
+        "Type": "Examen.Application.Dtos.AddFacturaDetalleDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

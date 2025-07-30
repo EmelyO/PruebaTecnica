@@ -1,0 +1,47 @@
+﻿@model IEnumerable<Examen.Web.Models.insurance.Factura.GetFacturaDto>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.FacturaId)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ClienteId)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Fecha)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.FacturaId)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.ClienteId)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Fecha)
+            </td>
+            <td>
+                @Html.ActionLink("Edit", "Edit", new {  id=item.FacturaId  }) |
+                    @Html.ActionLink("Detalles de la Factura", "Details", new { id = item.FacturaId }) |
+                    @Html.ActionLink("Delete", "Delete", new { id = item.FacturaId }) |
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

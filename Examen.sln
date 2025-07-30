@@ -1,0 +1,64 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Core", "Core", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Api", "Api", "{432BAD83-8D15-461C-A3EA-8C085F7D39CD}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infraestructure", "Infraestructure", "{13964DD9-F455-4895-890E-6BB02AF472FD}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Presentation", "Presentation", "{12670A41-80C7-4142-8E35-1FF3BB7D7BB4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Examen.Api", "Examen.Api\Examen.Api.csproj", "{6C31F62B-EEEE-4495-B472-BEE647702F58}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Examen.Application", "Examen.Application\Examen.Application.csproj", "{8DC7BF68-E163-440F-B90D-E01C23DAC065}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Examen.Domain", "Examen.Domain\Examen.Domain.csproj", "{117626ED-39DF-4AFE-92C0-3DAECE77F658}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Examen.Persistence", "Examen.Persistence\Examen.Persistence.csproj", "{7D5D953C-A503-4F68-AC00-5A1BACCCB28E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Examen.Web", "Examen.Web\Examen.Web.csproj", "{BEDEE9A2-32AA-4772-87F7-1078B5FC9136}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6C31F62B-EEEE-4495-B472-BEE647702F58}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6C31F62B-EEEE-4495-B472-BEE647702F58}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6C31F62B-EEEE-4495-B472-BEE647702F58}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6C31F62B-EEEE-4495-B472-BEE647702F58}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8DC7BF68-E163-440F-B90D-E01C23DAC065}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8DC7BF68-E163-440F-B90D-E01C23DAC065}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8DC7BF68-E163-440F-B90D-E01C23DAC065}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8DC7BF68-E163-440F-B90D-E01C23DAC065}.Release|Any CPU.Build.0 = Release|Any CPU
+		{117626ED-39DF-4AFE-92C0-3DAECE77F658}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{117626ED-39DF-4AFE-92C0-3DAECE77F658}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{117626ED-39DF-4AFE-92C0-3DAECE77F658}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{117626ED-39DF-4AFE-92C0-3DAECE77F658}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7D5D953C-A503-4F68-AC00-5A1BACCCB28E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7D5D953C-A503-4F68-AC00-5A1BACCCB28E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7D5D953C-A503-4F68-AC00-5A1BACCCB28E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7D5D953C-A503-4F68-AC00-5A1BACCCB28E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BEDEE9A2-32AA-4772-87F7-1078B5FC9136}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BEDEE9A2-32AA-4772-87F7-1078B5FC9136}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BEDEE9A2-32AA-4772-87F7-1078B5FC9136}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BEDEE9A2-32AA-4772-87F7-1078B5FC9136}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{6C31F62B-EEEE-4495-B472-BEE647702F58} = {432BAD83-8D15-461C-A3EA-8C085F7D39CD}
+		{8DC7BF68-E163-440F-B90D-E01C23DAC065} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{117626ED-39DF-4AFE-92C0-3DAECE77F658} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{7D5D953C-A503-4F68-AC00-5A1BACCCB28E} = {13964DD9-F455-4895-890E-6BB02AF472FD}
+		{BEDEE9A2-32AA-4772-87F7-1078B5FC9136} = {12670A41-80C7-4142-8E35-1FF3BB7D7BB4}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3A615FB3-EEE2-43F6-9923-7D8B6EFE40DE}
+	EndGlobalSection
+EndGlobal
